@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "version": "0.1.1",
+  "repository": "WalletAuthDev/cli",
+  "source": "6682ed004e8cb4b68b2645bbee83db0a5200d400",
+  "upstream": "d145c95ad66a459737f67e4004d69d092f58fde9",
+  "release": "v0.1.1",
+  "tarballSha256": "20435fd0171f38e9e2a2b467474bd6f80c2786318b7db60b9baf0f8adc944299",
+  "files": {
+    "LICENSE": "fdff9a27cc840d7e9f896cddc3a93d6c1d7a9f231ce8205ff9eb80b7b8a26e59",
+    "SKILL.md": "ae4c88af601a311416d97480232aa16723a319e96387d0f7bd9a4f3dbdd8af6b",
+    "references/workflow.md": "796dd5c2f1a3afab1b9ce1d825ea04409120cac356092acec9569472dfd6d9ef"
+  }
+}
