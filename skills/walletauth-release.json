@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "0.1.3",
+  "version": "0.1.4",
   "repository": "WalletAuthDev/cli",
-  "source": "f6c4e952de7ac0ff0cfee882d110f7908ca66ea2",
-  "upstream": "4bf0c5c7d8fa2b2a4d7bebf4403c45bcebd2f902",
-  "release": "v0.1.3",
-  "tarballSha256": "f18cfcc260fac5a5cdd4ab30489bbb564797ee6107737d7e6cecfb24b2bb31f0",
+  "source": "8a6c4903f5e60f8e20a3dd9751747ae913ee3efe",
+  "upstream": "049f0eb79e050a22109a7b120e0062ed5a0fb3a4",
+  "release": "v0.1.4",
+  "tarballSha256": "82e12b362bf7b806693e07fd54f7f14796574f45c3fba369539ac635469e5a1a",
   "files": {
     "LICENSE": "fdff9a27cc840d7e9f896cddc3a93d6c1d7a9f231ce8205ff9eb80b7b8a26e59",
-    "SKILL.md": "1d6c1e6664b4c17cba3cc8023ad164ffff4ca2db77e07149b10f14d03b3cf9b0",
+    "SKILL.md": "3ad5c32df438409b1b5d34c97164fc1d683983726c4477aaf679972692cf8385",
     "references/workflow.md": "796dd5c2f1a3afab1b9ce1d825ea04409120cac356092acec9569472dfd6d9ef"
   }
 }
